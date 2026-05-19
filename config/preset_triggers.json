@@ -1,0 +1,19 @@
+{
+  "presets": [
+    {
+      "name": "laoda_show",
+      "triggers": ["劳大", "牢大", "老大", "老大我想你了"],
+      "reply_text": "劳大来了，给你来个招牌双手飞吻。",
+      "speech_text": "劳大来了，给你来个招牌双手飞吻。",
+      "audio_file": "F:/Unitree_G1/VoiceInteractionSystem_win/assets/mmexport1761911595843.opus",
+      "actions": [
+        {
+          "type": "arm_action",
+          "name": "two-hand kiss"
+        }
+      ],
+      "auto_release_arm": true,
+      "end_session": false
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "arm_actions": [
+    {
+      "name": "release arm",
+      "id": 99,
+      "label_zh": "释放手臂",
+      "safe": true,
+      "category": "reset"
+    },
+    {
+      "name": "two-hand kiss",
+      "id": 11,
+      "label_zh": "双手飞吻",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "left kiss",
+      "id": 12,
+      "label_zh": "左侧飞吻",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "right kiss",
+      "id": 13,
+      "label_zh": "右侧飞吻",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "hands up",
+      "id": 15,
+      "label_zh": "举双手",
+      "safe": true,
+      "category": "pose"
+    },
+    {
+      "name": "clap",
+      "id": 17,
+      "label_zh": "鼓掌",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "high five",
+      "id": 18,
+      "label_zh": "击掌",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "hug",
+      "id": 19,
+      "label_zh": "拥抱",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "heart",
+      "id": 20,
+      "label_zh": "比心",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "right heart",
+      "id": 21,
+      "label_zh": "右侧比心",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "reject",
+      "id": 22,
+      "label_zh": "拒绝手势",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "right hand up",
+      "id": 23,
+      "label_zh": "右手举起",
+      "safe": true,
+      "category": "pose"
+    },
+    {
+      "name": "x-ray",
+      "id": 24,
+      "label_zh": "X 光姿势",
+      "safe": true,
+      "category": "pose"
+    },
+    {
+      "name": "face wave",
+      "id": 25,
+      "label_zh": "贴脸挥手",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "high wave",
+      "id": 26,
+      "label_zh": "高举挥手",
+      "safe": true,
+      "category": "gesture"
+    },
+    {
+      "name": "shake hand",
+      "id": 27,
+      "label_zh": "握手",
+      "safe": true,
+      "category": "gesture"
+    }
+  ]
+}

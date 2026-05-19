@@ -1,0 +1,18 @@
+{
+  "provider": "siliconflow",
+  "siliconflow": {
+    "base_url": "https://api.deepseek.com/chat/completions",
+    "model": "deepseek-chat",
+    "api_key": "",
+    "verify_ssl": true,
+    "timeout": 30.0
+  },
+  "robot": {
+    "target_ip": "192.168.123.164",
+    "local_ip": "192.168.123.1",
+    "network_interface": "",
+    "state_poll_interval": 0.5,
+    "asr_poll_interval": 0.2,
+    "default_volume": 50
+  }
+}
